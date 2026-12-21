@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "braid.society.secret"
-version = "0.1.5"
+version = "1.0.0"
 
 java {
   toolchain {
