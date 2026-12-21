@@ -2,11 +2,11 @@
 junit = "6.1.3"
 jacoco = "0.8.13"
 java = "25"
-jda = "6.7.0"
+jda = "6.8.0"
 logback = "1.6.8"
 shadow = "9.6.1"
-jackson = "2.23.0"
-jdave = "0.1.8"
+jackson = "2.23.1"
+jdave = "0.1.9"
 
 [libraries]
 junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
